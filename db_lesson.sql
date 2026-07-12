@@ -1,6 +1,6 @@
 --q1
 CREATE TABLE departments (
-department_id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    department_id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(20) NOT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
@@ -74,8 +74,8 @@ ORDER BY created_at;
 -- Q7
 SELECT name
 FROM people
-WHERE (gender = 2 AND age >= 20 AND age < 30)
-   OR (gender = 1 AND age >= 40 AND age < 50);
+WHERE (gender = 2 AND age BETWEEN 20 AND 29)
+   OR (gender = 1 AND age BETWEEN 40 AND 49);
 
 -- Q8
 SELECT * FROM people
